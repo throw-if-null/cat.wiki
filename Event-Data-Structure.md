@@ -1,23 +1,83 @@
 # Projects
 
+## Base
+
+```ts
+interface ProjectBase {
+	id: number;
+	typeId: number;
+	name: string;
+}
+```
+
 ## Projects Overview
 
+```ts
+interface ProjectOverview extends ProjectBase {
+	totalConfigurations: number;
+	totalEntries: number;
+}
+```
 
 ## Project Detail
 
+```ts
+interface ProjectDetails extends ProjectBase {
+	totalEntries: number;
+	configurations: ConfigurationOverview[];
+}
+```
+
+## Responses
+### Create
+```ts
+interface ProjectCreateResponse {
+	id: number;
+	typeId: number;
+	name: string;
+}
+```
+### Update
+```ts
+export interface ProjectUpdateResponse {
+	id: number;
+	typeId: number;
+	name: string;
+}
+```
+### Delete
+```ts
+export interface ProjectDeleteResponse {
+	id: number;
+	typeId: number;
+	name: string;
+}
+```
 
 # Configuration
 
+## Base
+```ts
+interface ConfigurationBase {
+	id: number;
+	typeId: number;
+	name: string;
+}
+```
+
 ## Config Overview
+
+```ts
+interface ConfigurationOverview extends ConfigurationBase {
+	entries: number;
+}
+```
 
 ## Config Details
 
 ```ts
-interface ConfigDetails {
-    id: number;
-    typeId: number;
-    name: string;
-    entries: ConfigDetailsEntry[];
+interface ConfigurationDetails extends ConfigurationBase {
+	entries: ConfigurationEntry[];
 }
 ```
 ```ts
@@ -30,7 +90,7 @@ interface ConfigDetailsEntry {
 }
 ```
 
-Example
+Example of whole configuration data
 
 ```json
 {
