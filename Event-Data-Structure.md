@@ -81,7 +81,7 @@ interface ConfigurationDetails extends ConfigurationBase {
 }
 ```
 ```ts
-interface ConfigDetailsEntry {
+interface ConfigurationEntry {
     id: number;
     key: string;
     value: string;
