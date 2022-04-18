@@ -11,6 +11,7 @@ interface ProjectBase {
 ```
 
 ## Projects Overview
+The projects overview page for one account. It lists all available projects, showing an `ProjectOverview[]`.
 
 ```ts
 interface ProjectOverview extends ProjectBase {
@@ -19,7 +20,8 @@ interface ProjectOverview extends ProjectBase {
 }
 ```
 
-## Project Detail
+## Project Detail / Config Overview 
+The details page for one project, aka the configuration overview page. It lists all configurations for one project, showing an `ConfigurationOverview[]`. Allows to add, update and delete them.
 
 ```ts
 interface ProjectDetails extends ProjectBase {
@@ -65,7 +67,8 @@ interface ConfigurationBase {
 }
 ```
 
-## Config Overview
+## Config Overview / Project Details
+The configuration overview page of one project. It lists all available configurations, showing an `ConfigurationOverview[]`.
 
 ```ts
 interface ConfigurationOverview extends ConfigurationBase {
@@ -74,6 +77,7 @@ interface ConfigurationOverview extends ConfigurationBase {
 ```
 
 ## Config Details
+The details page for one configuration. It lists all configuration entries. Allows to add, update and delete them.
 
 ```ts
 interface ConfigurationDetails extends ConfigurationBase {
