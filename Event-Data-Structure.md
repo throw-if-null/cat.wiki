@@ -112,7 +112,7 @@ Example of whole configuration data
       "key": "AUTH_REQUIRED",
       "value": true,
       "disabled": true,
-      "expire": 6901232123
+      "secondsToLive": 6901232123
     },
     {
       "id": 3,
